@@ -1,0 +1,418 @@
+{
+  "_about": "AI industry timeline: 14 companies. Only closed/announced rounds, not rumoured talks. Valuations are post-money as reported. Researched 2026-12-05; check sources for later changes.",
+  "facts": [
+    {
+      "subject": "OpenAI",
+      "attribute": "ceo",
+      "value": "Sam Altman",
+      "date": "2023-11-22",
+      "source": "https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI"
+    },
+    {
+      "subject": "OpenAI",
+      "attribute": "valuation",
+      "value": "$300B",
+      "date": "2025-03-31",
+      "source": "https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/"
+    },
+    {
+      "subject": "OpenAI",
+      "attribute": "valuation",
+      "value": "$500B",
+      "date": "2025-10-01",
+      "source": "https://news.crunchbase.com/ai/anthropic-raises-30b-second-largest-deal-all-time/"
+    },
+    {
+      "subject": "OpenAI",
+      "attribute": "valuation",
+      "value": "$852B",
+      "date": "2026-03-31",
+      "source": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    {
+      "subject": "OpenAI",
+      "attribute": "event",
+      "value": "Closed $122B round, largest in Silicon Valley history",
+      "date": "2026-03-31",
+      "source": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    {
+      "subject": "Anthropic",
+      "attribute": "ceo",
+      "value": "Dario Amodei",
+      "date": "2021-01-01",
+      "source": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    },
+    {
+      "subject": "Anthropic",
+      "attribute": "valuation",
+      "value": "$183B",
+      "date": "2025-09-02",
+      "source": "https://www.aol.com/articles/anthropic-valued-380-billion-latest-190341551.html"
+    },
+    {
+      "subject": "Anthropic",
+      "attribute": "valuation",
+      "value": "$380B",
+      "date": "2026-02-12",
+      "source": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation"
+    },
+    {
+      "subject": "Anthropic",
+      "attribute": "valuation",
+      "value": "$965B",
+      "date": "2026-05-28",
+      "source": "https://www.clickondetroit.com/business/2026/05/28/anthropic-vaults-to-a-965-billion-valuation-with-new-funding-as-claude-demand-surges/"
+    },
+    {
+      "subject": "Anthropic",
+      "attribute": "event",
+      "value": "Raised $65B and launched Claude Opus 4.8",
+      "date": "2026-05-28",
+      "source": "https://finance.yahoo.com/markets/article/anthropic-more-valuable-than-openai-in-latest-funding-round-184115376.html"
+    },
+    {
+      "subject": "Mistral AI",
+      "attribute": "ceo",
+      "value": "Arthur Mensch",
+      "date": "2023-04-01",
+      "source": "https://en.wikipedia.org/wiki/Mistral_AI"
+    },
+    {
+      "subject": "Mistral AI",
+      "attribute": "valuation",
+      "value": "EUR 11.7B",
+      "date": "2025-09-09",
+      "source": "https://thenextweb.com/news/mistral-3bn-series-d-samsung-21bn-valuation"
+    },
+    {
+      "subject": "Mistral AI",
+      "attribute": "valuation",
+      "value": "EUR 21B",
+      "date": "2026-09-08",
+      "source": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+    },
+    {
+      "subject": "Mistral AI",
+      "attribute": "event",
+      "value": "Series D of EUR 3B led by Samsung, largest European tech equity round",
+      "date": "2026-09-08",
+      "source": "https://www.euronews.com/2026/09/08/mistral-ai-raises-record-3-billion-in-samsung-led-funding-round"
+    },
+    {
+      "subject": "xAI",
+      "attribute": "ceo",
+      "value": "Elon Musk",
+      "date": "2023-07-12",
+      "source": "https://en.wikipedia.org/wiki/XAI_(company)"
+    },
+    {
+      "subject": "xAI",
+      "attribute": "valuation",
+      "value": "$230B",
+      "date": "2026-01-06",
+      "source": "https://sacra.com/research/why-spacex-acquired-xai/"
+    },
+    {
+      "subject": "xAI",
+      "attribute": "valuation",
+      "value": "$250B (in SpaceX deal)",
+      "date": "2026-02-02",
+      "source": "https://sacra.com/research/why-spacex-acquired-xai/"
+    },
+    {
+      "subject": "xAI",
+      "attribute": "owner",
+      "value": "Independent",
+      "date": "2023-07-12",
+      "source": "https://en.wikipedia.org/wiki/XAI_(company)"
+    },
+    {
+      "subject": "xAI",
+      "attribute": "owner",
+      "value": "SpaceX (all-stock acquisition)",
+      "date": "2026-02-02",
+      "source": "https://www.aol.com/articles/elon-musk-spacex-acquires-xai-230354793.html"
+    },
+    {
+      "subject": "Perplexity",
+      "attribute": "ceo",
+      "value": "Aravind Srinivas",
+      "date": "2022-08-01",
+      "source": "https://www.tipranks.com/private-companies/pc:perpl"
+    },
+    {
+      "subject": "Perplexity",
+      "attribute": "valuation",
+      "value": "$520M",
+      "date": "2024-01-04",
+      "source": "https://sacra.com/c/perplexity"
+    },
+    {
+      "subject": "Perplexity",
+      "attribute": "valuation",
+      "value": "$3B",
+      "date": "2024-06-01",
+      "source": "https://sacra.com/c/perplexity"
+    },
+    {
+      "subject": "Perplexity",
+      "attribute": "valuation",
+      "value": "$9B",
+      "date": "2024-12-01",
+      "source": "https://sacra.com/c/perplexity"
+    },
+    {
+      "subject": "Perplexity",
+      "attribute": "valuation",
+      "value": "$20B",
+      "date": "2025-09-10",
+      "source": "https://sacra.com/c/perplexity"
+    },
+    {
+      "subject": "Cohere",
+      "attribute": "ceo",
+      "value": "Aidan Gomez",
+      "date": "2019-01-01",
+      "source": "https://sacra.com/research/cohere"
+    },
+    {
+      "subject": "Cohere",
+      "attribute": "valuation",
+      "value": "$6.8B",
+      "date": "2025-08-14",
+      "source": "https://techcrunch.com/2025/08/14/cohere-hits-a-6-8b-valuation-as-investors-amd-nvidia-and-salesforce-double-down"
+    },
+    {
+      "subject": "Cohere",
+      "attribute": "valuation",
+      "value": "$7B",
+      "date": "2025-09-24",
+      "source": "https://techcrunch.com/2025/09/24/cohere-hits-7b-valuation-a-month-after-its-last-raise-partners-with-amd/"
+    },
+    {
+      "subject": "Cohere",
+      "attribute": "valuation",
+      "value": "CAD 35.7B (Series E initial close)",
+      "date": "2026-10-29",
+      "source": "https://lightreading.com/ai-machine-learning/cohere-wraps-initial-close-of-new-funding-round-to-fuel-sovereign-ai-efforts"
+    },
+    {
+      "subject": "Cohere",
+      "attribute": "event",
+      "value": "Agreed merger with Aleph Alpha",
+      "date": "2026-04-24",
+      "source": "https://www.unite.ai/?p=497595"
+    },
+    {
+      "subject": "Safe Superintelligence",
+      "attribute": "ceo",
+      "value": "Ilya Sutskever",
+      "date": "2025-07-01",
+      "source": "https://en.wikipedia.org/wiki/Safe_Superintelligence_Inc."
+    },
+    {
+      "subject": "Safe Superintelligence",
+      "attribute": "valuation",
+      "value": "$5B",
+      "date": "2024-09-04",
+      "source": "https://www.calcalistech.com/ctechnews/article/hjfywdtajl"
+    },
+    {
+      "subject": "Safe Superintelligence",
+      "attribute": "valuation",
+      "value": "$32B",
+      "date": "2025-04-11",
+      "source": "https://techcrunch.com/2025/04/12/openai-co-founder-ilya-sutskevers-safe-superintelligence-reportedly-valued-at-32b"
+    },
+    {
+      "subject": "Safe Superintelligence",
+      "attribute": "event",
+      "value": "NVIDIA strategic investment and Vera Rubin compute access",
+      "date": "2026-07-27",
+      "source": "https://siliconangle.com/?p=798095"
+    },
+    {
+      "subject": "Thinking Machines Lab",
+      "attribute": "ceo",
+      "value": "Mira Murati",
+      "date": "2025-02-01",
+      "source": "https://en.wikipedia.org/wiki/Mira_Murati"
+    },
+    {
+      "subject": "Thinking Machines Lab",
+      "attribute": "valuation",
+      "value": "$12B",
+      "date": "2025-07-15",
+      "source": "https://www.aol.com/news/mira-muratis-ai-startup-thinking-170344098.html"
+    },
+    {
+      "subject": "Scale AI",
+      "attribute": "ceo",
+      "value": "Alexandr Wang",
+      "date": "2016-06-01",
+      "source": "https://techcrunch.com/2025/06/13/scale-ai-confirms-significant-investment-from-meta-says-ceo-alexandr-wang-is-leaving/"
+    },
+    {
+      "subject": "Scale AI",
+      "attribute": "ceo",
+      "value": "Jason Droege (interim)",
+      "date": "2025-06-12",
+      "source": "https://www.businesswire.com/news/home/20250612873954/en/Scale-AI-Announces-Next-Phase-of-Companys-Evolution"
+    },
+    {
+      "subject": "Scale AI",
+      "attribute": "valuation",
+      "value": "$13.8B",
+      "date": "2024-05-21",
+      "source": "https://techcrunch.com/2025/06/13/scale-ai-confirms-significant-investment-from-meta-says-ceo-alexandr-wang-is-leaving/"
+    },
+    {
+      "subject": "Scale AI",
+      "attribute": "valuation",
+      "value": "$29B",
+      "date": "2025-06-12",
+      "source": "https://techcrunch.com/2025/06/13/scale-ai-confirms-significant-investment-from-meta-says-ceo-alexandr-wang-is-leaving/"
+    },
+    {
+      "subject": "Scale AI",
+      "attribute": "event",
+      "value": "Meta invested $14.3B for a 49% non-voting stake; Google and OpenAI moved work elsewhere",
+      "date": "2025-06-12",
+      "source": "https://www.deeplearning.ai/the-batch/meta-invests-14-3-billion-in-scale-ai-hires-ceo-alexandr-wang"
+    },
+    {
+      "subject": "Anysphere (Cursor)",
+      "attribute": "ceo",
+      "value": "Michael Truell",
+      "date": "2022-01-01",
+      "source": "https://dealroom.co/companies/anysphere-cursor/"
+    },
+    {
+      "subject": "Anysphere (Cursor)",
+      "attribute": "valuation",
+      "value": "$2.6B",
+      "date": "2024-12-19",
+      "source": "https://techcrunch.com/2024/12/19/in-just-4-months-ai-coding-assistant-cursor-raised-another-100m-at-a-2-5b-valuation-led-by-thrive-sources-say"
+    },
+    {
+      "subject": "Anysphere (Cursor)",
+      "attribute": "valuation",
+      "value": "$9.9B",
+      "date": "2025-06-05",
+      "source": "https://news.crunchbase.com/ai/anysphere-cursor-venture-funding-thrive/"
+    },
+    {
+      "subject": "Anysphere (Cursor)",
+      "attribute": "valuation",
+      "value": "$29.3B",
+      "date": "2025-11-13",
+      "source": "https://www.outlookbusiness.com/deeptech/artificial-intelligence/ai-coding-start-up-anysphere-raises-23-billion-soaring-to-293-billion-valuation"
+    },
+    {
+      "subject": "Databricks",
+      "attribute": "ceo",
+      "value": "Ali Ghodsi",
+      "date": "2016-01-01",
+      "source": "https://thenextweb.com/news/databricks-closes-5-billion-round-at-190-billion-valuation"
+    },
+    {
+      "subject": "Databricks",
+      "attribute": "valuation",
+      "value": "$62B",
+      "date": "2024-12-17",
+      "source": "https://techcrunch.com/2026/07/17/databricks-hits-188b-valuation-extending-its-run-as-ais-favorite-second-act/"
+    },
+    {
+      "subject": "Databricks",
+      "attribute": "valuation",
+      "value": "$100B",
+      "date": "2025-09-08",
+      "source": "https://techcrunch.com/2026/07/17/databricks-hits-188b-valuation-extending-its-run-as-ais-favorite-second-act/"
+    },
+    {
+      "subject": "Databricks",
+      "attribute": "valuation",
+      "value": "$134B",
+      "date": "2026-02-09",
+      "source": "https://siliconangle.com/2026/02/09/databricks-closes-7b-financing-round-134b-valuation/"
+    },
+    {
+      "subject": "Databricks",
+      "attribute": "valuation",
+      "value": "$190B",
+      "date": "2026-08-13",
+      "source": "https://siliconangle.com/2026/08/13/databricks-raises-another-5b-annualized-revenue-tops-7b/"
+    },
+    {
+      "subject": "Databricks",
+      "attribute": "event",
+      "value": "Passed $7B revenue run-rate with 80%+ growth",
+      "date": "2026-08-13",
+      "source": "https://www.cmswire.com/ai-platforms/databricks-hits-7b-run-rate/"
+    },
+    {
+      "subject": "ElevenLabs",
+      "attribute": "ceo",
+      "value": "Mati Staniszewski",
+      "date": "2022-01-01",
+      "source": "https://themusicnetwork.com/news/ai-audio-startup-elevenlabs-valuation-funding-round"
+    },
+    {
+      "subject": "ElevenLabs",
+      "attribute": "valuation",
+      "value": "$3.3B",
+      "date": "2025-01-30",
+      "source": "https://www.thestar.com.my/tech/tech-news/2026/02/04/elevenlabs-raises-500-million-at-11-billion-valuation-wsj-reports"
+    },
+    {
+      "subject": "ElevenLabs",
+      "attribute": "valuation",
+      "value": "$11B",
+      "date": "2026-02-04",
+      "source": "https://elevenlabs.io/blog/series-d"
+    },
+    {
+      "subject": "Figure AI",
+      "attribute": "ceo",
+      "value": "Brett Adcock",
+      "date": "2022-01-01",
+      "source": "https://www.therobotreport.com/figure-ai-raises-1b-in-series-c-funding-toward-humanoid-robot-development/"
+    },
+    {
+      "subject": "Figure AI",
+      "attribute": "valuation",
+      "value": "$2.6B",
+      "date": "2024-02-27",
+      "source": "https://sacra.com/c/figure-ai/"
+    },
+    {
+      "subject": "Figure AI",
+      "attribute": "valuation",
+      "value": "$39B",
+      "date": "2025-09-16",
+      "source": "https://figure.ai/news/series-c"
+    },
+    {
+      "subject": "Inflection AI",
+      "attribute": "ceo",
+      "value": "Mustafa Suleyman",
+      "date": "2022-03-01",
+      "source": "https://siliconangle.com/2024/03/19/microsoft-appoints-inflection-ai-ceo-mustafa-suleyman-lead-consumer-ai-unit/"
+    },
+    {
+      "subject": "Inflection AI",
+      "attribute": "ceo",
+      "value": "Sean White",
+      "date": "2024-03-19",
+      "source": "https://www.inc.com/sam-blum/as-inflection-ais-leadership-shakeup-raises-questions-the-company-insists-its-equipped-for-the-future.html"
+    },
+    {
+      "subject": "Inflection AI",
+      "attribute": "event",
+      "value": "Most staff left for Microsoft AI; pivoted from consumer chatbot Pi to business licensing",
+      "date": "2024-03-19",
+      "source": "https://ca.finance.yahoo.com/news/inflection-ai-plans-pivot-most-214440697.html"
+    }
+  ]
+}

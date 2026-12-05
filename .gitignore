@@ -1,0 +1,5 @@
+memory.json
+__pycache__/
+.pytest_cache/
+.env
+my_watchlist.json

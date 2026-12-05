@@ -1,0 +1,124 @@
+{
+  "_about": "Public career facts about AI founders and companies. Dates are approximate to the month. Data as of mid-2026; check sources for later changes.",
+  "facts": [
+    {
+      "subject": "OpenAI",
+      "attribute": "ceo",
+      "value": "Sam Altman",
+      "date": "2019-03-01",
+      "source": "https://en.wikipedia.org/wiki/Sam_Altman"
+    },
+    {
+      "subject": "OpenAI",
+      "attribute": "ceo",
+      "value": "Mira Murati (interim)",
+      "date": "2023-11-17",
+      "source": "https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI"
+    },
+    {
+      "subject": "OpenAI",
+      "attribute": "ceo",
+      "value": "Emmett Shear (interim)",
+      "date": "2023-11-20",
+      "source": "https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI"
+    },
+    {
+      "subject": "OpenAI",
+      "attribute": "ceo",
+      "value": "Sam Altman",
+      "date": "2023-11-22",
+      "source": "https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI"
+    },
+    {
+      "subject": "Ilya Sutskever",
+      "attribute": "role",
+      "value": "Chief Scientist, OpenAI",
+      "date": "2015-12-01",
+      "source": "https://en.wikipedia.org/wiki/Ilya_Sutskever"
+    },
+    {
+      "subject": "Ilya Sutskever",
+      "attribute": "role",
+      "value": "Co-founder, Safe Superintelligence (SSI)",
+      "date": "2024-06-01",
+      "source": "https://en.wikipedia.org/wiki/Ilya_Sutskever"
+    },
+    {
+      "subject": "Mira Murati",
+      "attribute": "role",
+      "value": "CTO, OpenAI",
+      "date": "2018-01-01",
+      "source": "https://en.wikipedia.org/wiki/Mira_Murati"
+    },
+    {
+      "subject": "Mira Murati",
+      "attribute": "role",
+      "value": "Founder & CEO, Thinking Machines Lab",
+      "date": "2025-02-01",
+      "source": "https://en.wikipedia.org/wiki/Mira_Murati"
+    },
+    {
+      "subject": "Mustafa Suleyman",
+      "attribute": "role",
+      "value": "Co-founder, DeepMind",
+      "date": "2010-09-01",
+      "source": "https://en.wikipedia.org/wiki/Mustafa_Suleyman"
+    },
+    {
+      "subject": "Mustafa Suleyman",
+      "attribute": "role",
+      "value": "Co-founder & CEO, Inflection AI",
+      "date": "2022-03-01",
+      "source": "https://en.wikipedia.org/wiki/Mustafa_Suleyman"
+    },
+    {
+      "subject": "Mustafa Suleyman",
+      "attribute": "role",
+      "value": "CEO, Microsoft AI",
+      "date": "2024-03-01",
+      "source": "https://en.wikipedia.org/wiki/Mustafa_Suleyman"
+    },
+    {
+      "subject": "Dario Amodei",
+      "attribute": "role",
+      "value": "VP of Research, OpenAI",
+      "date": "2016-07-01",
+      "source": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    },
+    {
+      "subject": "Dario Amodei",
+      "attribute": "role",
+      "value": "Co-founder & CEO, Anthropic",
+      "date": "2021-01-01",
+      "source": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    },
+    {
+      "subject": "Arthur Mensch",
+      "attribute": "role",
+      "value": "Researcher, Google DeepMind",
+      "date": "2020-01-01",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Mensch"
+    },
+    {
+      "subject": "Arthur Mensch",
+      "attribute": "role",
+      "value": "Co-founder & CEO, Mistral AI",
+      "date": "2023-04-01",
+      "source": "https://en.wikipedia.org/wiki/Mistral_AI"
+    },
+    {
+      "subject": "Alexandr Wang",
+      "attribute": "role",
+      "value": "Co-founder & CEO, Scale AI",
+      "date": "2016-06-01",
+      "source": "https://techcrunch.com/2025/06/13/scale-ai-confirms-significant-investment-from-meta-says-ceo-alexandr-wang-is-leaving/"
+    },
+    {
+      "subject": "Alexandr Wang",
+      "attribute": "role",
+      "value": "Leads AI / superintelligence effort, Meta",
+      "date": "2025-06-12",
+      "source": "https://techcrunch.com/2025/06/13/scale-ai-confirms-significant-investment-from-meta-says-ceo-alexandr-wang-is-leaving/"
+    }
+  ]
+}
